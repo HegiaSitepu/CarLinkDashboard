@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CarLink Dashboard</string>
+    <string name="app_subtitle">Custom Car Dashboard &amp; Projection Companion</string>
+    <string name="status_waiting">WAITING FOR DISPLAY / HEAD UNIT…</string>
+    <string name="status_offline">● OFFLINE</string>
+    <string name="status_session_active">● PROJECTION ACTIVE</string>
+    <string name="btn_open_preview">Buka Dashboard Mobil (Full Screen)</string>
+    <string name="btn_start_projection">Mulai Projection Session (VirtualDisplay + RFB)</string>
+    <string name="btn_stop_projection">Hentikan Projection Session</string>
+    <string name="btn_display_settings">Pengaturan Resolusi &amp; Tema</string>
+    <string name="btn_view_logs">Lihat Log Diagnostik</string>
+    <string name="btn_permissions">Cek Izin Aplikasi</string>
+    <string name="label_apps">APPS</string>
+    <string name="app_youtube">YouTube</string>
+    <string name="app_radio">Radio ID</string>
+    <string name="app_iptv">TV / IPTV</string>
+    <string name="app_local">Media Offline</string>
+    <string name="voice_prompt">Ucapkan pencarian atau perintah (YouTube, Radio, TV, Kembali)</string>
+</resources>

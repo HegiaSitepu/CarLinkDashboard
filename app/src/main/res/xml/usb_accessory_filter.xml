@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Standard Android Open Accessory (AOA) filter.
+     Note: Official proprietary OEM/VNC Automotive handshakes require an officially licensed SDK. -->
+<resources>
+    <usb-accessory version="1.0" />
+</resources>
